@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        h1{
+            background-color: brown;
+            color:whitesmoke;
+            font-size: 40px;
+            padding: 30px;
+            text-align: center;
+        }
+        p{
+            font-size: 30px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        label{
+            font-size: 20px;
+
+        }
+        span{
+            font-weight: bolder;
+            margin-right: 10px;
+
+        }
+        #correct,#incorrect{
+            display:none
+        }
+        #modi:checked~ #correct{
+            display:block;
+        }
+        #rahul:checked~ #incorrect,
+        #dhoni:checked~ #incorrect,
+        #virat:checked~ #incorrect{
+            display:block;
+        }
+        #correct,#htmlcorrect,#icorrect,#wcorrect,#bcorrect{
+            margin-top: 20px;
+            background-color: green;
+            color:white;
+            padding:20px;
+        }
+        #incorrect,#htmlincorrect,#iincorrect,#wincorrect,#bincorrect{
+            margin-top: 20px;
+            background-color:red;
+            color:white;
+            padding:20px;
+        
+        }
+        #htmlcorrect,#htmlincorrect{
+            display:none
+        }
+        #q2a:checked~ #htmlcorrect{
+            display:block
+        }
+        #q2b:checked~ #htmlincorrect,
+        #q2c:checked~ #htmlincorrect,
+        #q2d:checked~ #htmlincorrect{
+            display:block
+        }
+        #icorrect,#iincorrect{
+            display:none
+        }
+        #q3b:checked~ #icorrect{
+            display:block
+        }
+        #q3a:checked~ #iincorrect,
+        #q3c:checked~ #iincorrect,
+        #q3d:checked~ #iincorrect{
+            display:block
+        }
+
+        #wcorrect,#wincorrect{
+            display:none
+        }
+        #q4b:checked~ #wcorrect{
+            display:block
+        }
+        #q4a:checked~ #wincorrect,
+        #q4c:checked~ #wincorrect,
+        #q4d:checked~ #wincorrect{
+            display:block
+        }
+        #bcorrect,#bincorrect{
+            display:none
+        }
+        #q5d:checked~ #bcorrect{
+            display:block
+        }
+        #q5a:checked~ #bincorrect,
+        #q5c:checked~ #bincorrect,
+        #q5b :checked~ #bincorrect{
+            display:block
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>Quiz Application</h1>
+    <p>1.Who is the Prime Minister of India?</p>
+    <span>A. </span><input type ="radio" id="rahul" name="pm">
+    <label for ="rahul">Rahul Gandhi</label><br>
+     <span>B. </span><input type ="radio" id="modi" name="pm">
+    <label for ="modi">Modi Ji</label><br>
+    <span>C. </span><input type ="radio" id="dhoni" name="pm">
+    <label for ="dhoni">Ms Dhoni</label><br>
+    <span>C. </span><input type ="radio" id="virat" name="pm">
+    <label for ="virat">Virat Kohli</label>
+    <h3 id="correct">CORRECT!!</h3>
+    <h4 id ="incorrect">INCORRECT! Try Again></h4>
+
+    <p>2. What is the full form of HTML?</p>
+    <span>A. </span><input type ="radio" id="q2a" name="q2">
+    <label for ="q2a">Hyper Text Markup Language</label><br>
+     <span>B. </span><input type ="radio" id="q2b" name="q2">
+    <label for ="q2b">High Text Machinwe Language</label><br>
+    <span>C. </span><input type ="radio" id="q2c" name="q2">
+    <label for ="q2c">Hyper Text Mark Language</label><br>
+    <span>C. </span><input type ="radio" id="q2d" name="q2">
+    <label for ="q2d">none</label>
+    <h3 id="htmlcorrect">CORRECT!!</h3>
+    <h4 id ="htmlincorrect">INCORRECT! Try Again></h4>
+
+
+    <p>3. What is the capital of India?</p>
+    <span>A. </span><input type ="radio" id="q3a" name="q3">
+    <label for ="q3a">Mumbai</label><br>
+     <span>B. </span><input type ="radio" id="q3b" name="q3">
+    <label for ="q3b">New Delhi</label><br>
+    <span>C. </span><input type ="radio" id="q3c" name="q3">
+    <label for ="q3c">Kolkata</label><br>
+    <span>C. </span><input type ="radio" id="q3d" name="q3">
+    <label for ="q3d">Chennai</label>
+    <h3 id="icorrect">CORRECT!!</h3>
+    <h4 id ="iincorrect">INCORRECT! Try Again></h4>
+
+    <p>4. How many days are in a week?</p>
+    <span>A. </span><input type ="radio" id="q4a" name="q4">
+    <label for ="q4a">5</label><br>
+     <span>B. </span><input type ="radio" id="q4b" name="q4">
+    <label for ="q4b">7</label><br>
+    <span>C. </span><input type ="radio" id="q4c" name="q4">
+    <label for ="q4c">6</label><br>
+    <span>C. </span><input type ="radio" id="q4d" name="q4">
+    <label for ="q4d">8</label>
+    <h3 id="wcorrect">CORRECT!!</h3>
+    <h4 id ="wincorrect">INCORRECT! Try Again></h4>
+
+<p>5. Which is the national animal of India?</p>
+    <span>A. </span><input type ="radio" id="q5a" name="q5">
+    <label for ="q5a">Lion</label><br>
+     <span>B. </span><input type ="radio" id="q5b" name="q5">
+    <label for ="q5b">Elephant</label><br>
+    <span>C. </span><input type ="radio" id="q5c" name="q5">
+    <label for ="q5c">Deer</label><br>
+    <span>C. </span><input type ="radio" id="q5d" name="q5">
+    <label for ="q5d">Tiger</label>
+    <h3 id="bcorrect">CORRECT!!</h3>
+    <h4 id ="bincorrect">INCORRECT! Try Again></h4>
+    
+
+    
+
+    
+
+    
+
+
+</body>
+</html>
